@@ -1,0 +1,7 @@
+{
+  "name": "UtopFX Journal 90",
+  "description": "A professional UtopFX trading journal and 90-day growth tracker integrated with Telegram for data persistence and backup.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
